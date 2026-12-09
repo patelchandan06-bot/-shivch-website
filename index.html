@@ -1,136 +1,222 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>SHIVCH Bespoke | Tailored to Perfection</title>
-  <meta name="description" content="SHIVCH Bespoke — Made to measure suits, shirts and fabrics for the modern gentleman.">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SHIVCH BESPOKE | Tailored to Perfection</title>
+  <!-- Google Fonts: Cormorant Garamond (Serif) & Montserrat (Sans-Serif) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
-  <!-- ================= HEADER ================= -->
-  <header class="site-header">
-    <div class="header-inner">
-      <a href="index.html" class="logo">
-        <span class="logo-main">SHIVCH</span>
-        <span class="logo-sub">BESPOKE</span>
-      </a>
+  <!-- Header & Hero Wrapper -->
+  <div class="hero-wrapper" id="home">
+    <!-- Background Slide Image & Gradient Overlay -->
+    <div class="hero-bg" id="hero-bg"></div>
+    <div class="hero-overlay"></div>
 
-      <nav class="main-nav" id="main-nav">
-        <a href="index.html" class="nav-link active">Home</a>
-        <a href="mtm.html" class="nav-link">MTM</a>
-        <a href="shirts.html" class="nav-link">Shirts</a>
-        <a href="suits.html" class="nav-link">Suits</a>
-        <a href="fabrics.html" class="nav-link">Fabrics</a>
-        <a href="about.html" class="nav-link">About</a>
-        <a href="contact.html" class="nav-link">Contact</a>
-      </nav>
+    <!-- Navigation Bar -->
+    <header class="navbar">
+      <div class="nav-container">
+        <a href="#home" class="brand">
+          <span class="brand-main">SHIVCH</span>
+          <span class="brand-sub">B E S P O K E</span>
+        </a>
 
-      <a href="contact.html" class="btn btn-outline btn-nav">Book Appointment</a>
+        <nav class="nav-links" id="nav-links">
+          <a href="#home" class="active">HOME</a>
+          <a href="#mtm">MTM</a>
+          <a href="#shirts">SHIRTS</a>
+          <a href="#suits">SUITS</a>
+          <a href="#fabrics">FABRICS</a>
+          <a href="#about">ABOUT</a>
+          <a href="#contact">CONTACT</a>
+        </nav>
 
-      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
-  </header>
+        <div class="nav-actions">
+          <button class="btn-outline-light open-booking">BOOK APPOINTMENT</button>
+          <button class="menu-toggle" id="menu-toggle" aria-label="Menu">&#9776;</button>
+        </div>
+      </div>
+    </header>
 
-  <!-- ================= HERO ================= -->
-  <section class="hero">
-    <div class="hero-slide-index" aria-hidden="true">
-      <span class="slide-num active" data-slide="0">01</span>
-      <span class="slide-num" data-slide="1">02</span>
-      <span class="slide-num" data-slide="2">03</span>
-    </div>
+    <!-- Hero Main Content -->
+    <main class="hero-main">
+      <!-- Left Slide Counter -->
+      <div class="slide-indicators">
+        <button class="indicator active" data-slide="0">01</button>
+        <span class="indicator-line"></span>
+        <button class="indicator" data-slide="1">02</button>
+        <button class="indicator" data-slide="2">03</button>
+      </div>
 
-    <div class="hero-inner">
+      <!-- Center-Left Typography & CTAs -->
       <div class="hero-content">
-        <div class="eyebrow"><span class="eyebrow-line"></span> Tailored to Perfection</div>
-        <h1 class="hero-title">
-          You Dream.<br>
-          <span class="accent-text">We Tailor.</span>
-        </h1>
-        <p class="hero-desc">Experience the art of bespoke tailoring. Made to Measure for the modern gentleman.</p>
-        <div class="hero-actions">
-          <a href="suits.html" class="btn btn-fill">Explore Collection <span class="arrow">→</span></a>
-          <a href="contact.html" class="btn btn-outline">Book Appointment</a>
+        <div class="eyebrow">
+          <span class="eyebrow-line"></span>
+          <span id="hero-eyebrow">TAILORED TO PERFECTION</span>
+        </div>
+        <h1 id="hero-title">You Dream.<br>We Tailor.</h1>
+        <p id="hero-desc">
+          Experience the art of bespoke tailoring.<br>
+          Made to Measure for the modern gentleman.
+        </p>
+        <div class="hero-cta-group">
+          <a href="#mtm" class="btn-gold">EXPLORE COLLECTION &nbsp;&rarr;</a>
+          <button class="btn-outline-light open-booking">BOOK APPOINTMENT</button>
         </div>
       </div>
 
-      <div class="hero-media">
-        <!-- Replace this placeholder with your own tailoring photo (recommended 1200x1400) -->
-        <div class="hero-image-placeholder">
-          <span>Add hero photo<br><small>images/hero-suit.jpg</small></span>
+      <!-- Right Controls: Slider Arrows & Watch Film -->
+      <div class="hero-right-controls">
+        <div class="slider-arrows">
+          <button id="next-slide" class="arrow-btn" aria-label="Next Slide">&rarr;</button>
+          <button id="prev-slide" class="arrow-btn" aria-label="Previous Slide">&larr;</button>
+        </div>
+
+        <button class="watch-film-btn" id="open-film">
+          <span class="play-circle">&#9654;</span>
+          <span>WATCH THE FILM</span>
+        </button>
+      </div>
+    </main>
+
+    <!-- 4-Column Feature Strip -->
+    <section class="features-strip">
+      <div class="features-grid">
+        <div class="feature-item">
+          <div class="feature-icon">
+            <!-- Scissors SVG -->
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3">
+              <circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/>
+              <line x1="20" y1="4" x2="8.12" y2="15.88"/>
+              <line x1="14.47" y1="14.48" x2="20" y2="20"/>
+              <line x1="8.12" y1="8.12" x2="12" y2="12"/>
+            </svg>
+          </div>
+          <div class="feature-text">
+            <h3>MADE TO MEASURE</h3>
+            <p>Personalized fit crafted just for you.</p>
+          </div>
+        </div>
+
+        <div class="feature-item">
+          <div class="feature-icon">
+            <!-- Fabric Swatch SVG -->
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3">
+              <path d="M5 3h14v18H5z" stroke-dasharray="2 1"/>
+              <line x1="9" y1="3" x2="9" y2="21"/>
+            </svg>
+          </div>
+          <div class="feature-text">
+            <h3>PREMIUM FABRICS</h3>
+            <p>Handpicked from the finest mills.</p>
+          </div>
+        </div>
+
+        <div class="feature-item">
+          <div class="feature-icon">
+            <!-- Needle & Thread SVG -->
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3">
+              <path d="M18 3L6 15M18 3c1.5 1.5.5 4-2 6s-7 3-8 6 2 5 5 4 5-4 5-4"/>
+              <circle cx="17" cy="4" r="1"/>
+            </svg>
+          </div>
+          <div class="feature-text">
+            <h3>EXPERT CRAFTSMANSHIP</h3>
+            <p>Precision tailoring by skilled artisans.</p>
+          </div>
+        </div>
+
+        <div class="feature-item">
+          <div class="feature-icon">
+            <!-- Crown SVG -->
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3">
+              <path d="M3 18h18M4 15l2-9 6 5 6-5 2 9H4z"/>
+            </svg>
+          </div>
+          <div class="feature-text">
+            <h3>TIMELESS STYLE</h3>
+            <p>Classic designs for the modern man.</p>
+          </div>
         </div>
       </div>
-    </div>
+    </section>
+  </div>
 
-    <div class="hero-side-controls">
-      <button class="circle-btn" id="hero-next" aria-label="Next slide">→</button>
-      <button class="circle-btn" id="hero-prev" aria-label="Previous slide">←</button>
-    </div>
-
-    <button class="watch-film" id="watch-film">
-      <span class="play-circle">▶</span> Watch the Film
-    </button>
-  </section>
-
-  <!-- ================= FEATURES BAR ================= -->
-  <section class="features-bar">
-    <div class="feature">
-      <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M6 9a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Zm0 11a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Zm0-11 14 7m-14-7L20 4M6 20l6-3"/></svg>
-      <div>
-        <h3>Made to Measure</h3>
-        <p>Personalized fit crafted just for you.</p>
+  <!-- Light Editorial Section: Tailored Around You -->
+  <section class="mtm-section" id="mtm">
+    <div class="mtm-container">
+      <div class="mtm-text">
+        <span class="mtm-eyebrow">MADE TO MEASURE</span>
+        <h2>Tailored Around You</h2>
+        <p>From fabric to fit, every detail is customized to reflect your personality and style.</p>
+        <a href="#suits" class="btn-outline-dark">DISCOVER MTM &nbsp;&rarr;</a>
       </div>
-    </div>
-    <div class="feature">
-      <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M4 4h13l3 3v13H7l-3-3z"/><path d="M4 4v13l3 3M4 8h4M4 12h4M4 16h4"/></svg>
-      <div>
-        <h3>Premium Fabrics</h3>
-        <p>Handpicked from the finest mills.</p>
-      </div>
-    </div>
-    <div class="feature">
-      <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M4 20 15 9m0 0 2-2 3 3-2 2m-3-3 3 3M6 18l1.5 1.5M4.5 16.5 6 18"/></svg>
-      <div>
-        <h3>Expert Craftsmanship</h3>
-        <p>Precision tailoring by skilled artisans.</p>
-      </div>
-    </div>
-    <div class="feature">
-      <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="m2 7 4 3 6-6 6 6 4-3-2 12H4Z"/></svg>
-      <div>
-        <h3>Timeless Style</h3>
-        <p>Classic designs for the modern man.</p>
+      <div class="mtm-image-box">
+        <img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=1000&q=80" alt="Bespoke chalked suit jackets hanging on rack">
       </div>
     </div>
   </section>
 
-  <!-- ================= MTM INTRO ================= -->
-  <section class="mtm-intro">
-    <div class="mtm-text">
-      <div class="eyebrow eyebrow-dark">Made to Measure</div>
-      <h2 class="section-title">Tailored Around You</h2>
-      <p class="section-desc">From fabric to fit, every detail is customized to reflect your personality and style.</p>
-      <a href="mtm.html" class="btn btn-outline btn-dark">Discover MTM <span class="arrow">→</span></a>
-    </div>
-    <div class="mtm-media">
-      <!-- Replace this placeholder with your own photo (recommended 1200x1400) -->
-      <div class="mtm-image-placeholder">
-        <span>Add photo<br><small>images/mtm-suits.jpg</small></span>
+  <!-- Minimal Luxury Footer -->
+  <footer class="footer" id="contact">
+    <div class="footer-inner">
+      <div class="brand">
+        <span class="brand-main">SHIVCH</span>
+        <span class="brand-sub">B E S P O K E</span>
       </div>
+      <p class="footer-copy">&copy; 2026 SHIVCH BESPOKE. All Rights Reserved.</p>
+      <button class="btn-outline-light open-booking">BOOK PRIVATE CONSULTATION</button>
     </div>
-  </section>
+  </footer>
 
-  <!-- ================= WHATSAPP FLOAT ================= -->
-  <a href="https://wa.me/910000000000" class="whatsapp-float" aria-label="Chat on WhatsApp" target="_blank" rel="noopener">
-    <svg viewBox="0 0 32 32" width="28" height="28" fill="#fff"><path d="M16.001 3C9.373 3 4 8.373 4 15c0 2.386.7 4.605 1.905 6.47L4 29l7.72-1.867A11.94 11.94 0 0 0 16 27c6.628 0 12-5.373 12-12S22.629 3 16.001 3Zm6.94 17.06c-.29.815-1.44 1.5-2.35 1.69-.62.13-1.43.23-4.16-.89-3.49-1.44-5.74-4.98-5.91-5.21-.17-.23-1.41-1.88-1.41-3.58 0-1.7.9-2.53 1.22-2.88.29-.32.64-.4.86-.4.21 0 .43 0 .62.01.2.01.46-.08.72.55.29.7.98 2.4 1.06 2.57.08.17.14.37.03.6-.11.23-.17.37-.34.57-.17.2-.36.44-.51.6-.17.17-.35.36-.15.7.2.35.9 1.49 1.94 2.41 1.34 1.19 2.46 1.56 2.81 1.74.35.17.55.15.76-.09.2-.24.86-1.01 1.09-1.36.23-.35.46-.29.77-.17.32.11 2.02.96 2.37 1.13.35.17.58.26.66.4.09.15.09.84-.2 1.65Z"/></svg>
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/919999999999?text=Hello%20Shivch%20Bespoke,%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener" class="whatsapp-float" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 32 32" fill="currentColor">
+      <path d="M16 2.9A13.1 13.1 0 0 0 4.6 22.5L3 29l6.7-1.7A13.1 13.1 0 1 0 16 2.9zm7.6 18.5c-.3.9-1.8 1.7-2.5 1.8-.7.1-1.5.2-2.4-.1-.6-.2-1.3-.4-2.2-.9-3.9-1.7-6.4-5.6-6.6-5.9-.2-.3-1.6-2.1-1.6-4s1-2.8 1.4-3.2c.4-.4.8-.5 1.1-.5h.8c.3 0 .6-.1.9.7.3.8 1.1 2.7 1.2 2.9.1.2.2.4 0 .7-.1.3-.2.4-.4.7-.2.2-.4.5-.6.7-.2.2-.4.4-.2.8.2.4 1 1.6 2.1 2.6 1.5 1.3 2.7 1.7 3.1 1.9.4.2.6.2.8-.1.2-.3 1-1.1 1.2-1.5.3-.4.5-.3.9-.2.4.1 2.3 1.1 2.7 1.3.4.2.7.3.8.5.1.2.1 1.1-.2 2z"/>
+    </svg>
   </a>
 
-  <script src="js/script.js"></script>
+  <!-- Book Appointment Modal -->
+  <div class="modal" id="booking-modal">
+    <div class="modal-box">
+      <button class="modal-close" id="close-booking">&times;</button>
+      <span class="mtm-eyebrow">PRIVATE ATELIER</span>
+      <h2>Book an Appointment</h2>
+      <p>Schedule a one-on-one fitting with our master tailor.</p>
+      <form id="booking-form">
+        <input type="text" placeholder="Full Name" required />
+        <input type="tel" placeholder="Phone / WhatsApp Number" required />
+        <select required>
+          <option value="" disabled selected>Select Service</option>
+          <option>Bespoke Suit</option>
+          <option>Made-to-Measure Shirt</option>
+          <option>Wedding & Ceremonial Wear</option>
+          <option>Fabric Consultation</option>
+        </select>
+        <input type="date" required />
+        <button type="submit" class="btn-gold full-width">CONFIRM REQUEST</button>
+        <p id="booking-msg" class="form-msg"></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- Watch Film Modal -->
+  <div class="modal" id="film-modal">
+    <div class="modal-box film-box">
+      <button class="modal-close" id="close-film">&times;</button>
+      <span class="mtm-eyebrow">THE ATELIER FILM</span>
+      <h2>The Art of Hand-Basted Tailoring</h2>
+      <div class="film-placeholder">
+        <p>Embed your YouTube or Vimeo brand film iframe here.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
 </body>
 </html>
